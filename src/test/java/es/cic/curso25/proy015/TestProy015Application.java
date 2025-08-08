@@ -5,7 +5,7 @@ import org.springframework.boot.SpringApplication;
 public class TestProy015Application {
 
 	public static void main(String[] args) {
-		SpringApplication.from(Proy014Application::main).with(TestcontainersConfiguration.class).run(args);
+		SpringApplication.from(Proy015Application::main).with(TestcontainersConfiguration.class).run(args);
 	}
 
 }

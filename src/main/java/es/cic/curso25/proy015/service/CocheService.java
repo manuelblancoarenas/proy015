@@ -1,4 +1,4 @@
-package es.cic.curso25.proy014.service;
+package es.cic.curso25.proy015.service;
 
 import java.util.List;
 import java.util.Optional;
@@ -7,12 +7,12 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import es.cic.curso25.proy014.model.Coche;
-import es.cic.curso25.proy014.model.Garaje;
-import es.cic.curso25.proy014.model.Multa;
-import es.cic.curso25.proy014.repository.CocheRepository;
-import es.cic.curso25.proy014.repository.GarajeRepository;
-import es.cic.curso25.proy014.repository.MultaRepository;
+import es.cic.curso25.proy015.model.Coche;
+import es.cic.curso25.proy015.model.Garaje;
+import es.cic.curso25.proy015.model.Multa;
+import es.cic.curso25.proy015.repository.CocheRepository;
+import es.cic.curso25.proy015.repository.GarajeRepository;
+import es.cic.curso25.proy015.repository.MultaRepository;
 
 @Service
 @Transactional
